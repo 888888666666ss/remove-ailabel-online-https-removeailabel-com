@@ -1,0 +1,24 @@
+{
+  "title": "Contact | Remove Ailabel Online",
+  "description": "Send the site owner a question about a photo check or a privacy request.",
+  "h1": "Contact",
+  "heroText": "Use the form on this page to send a message to the site owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "photo-results",
+      "title": "Report a photo check",
+      "body": "Include your device and browser, what kind of file you tried, and the result you expected versus what appeared. Leave out the photo itself and any coordinates."
+    },
+    {
+      "id": "privacy-requests",
+      "title": "Make a privacy request",
+      "body": "Describe what information you previously sent and what you'd like done with it. The [privacy policy](/privacy/) explains what the site receives."
+    },
+    {
+      "id": "platform-questions",
+      "title": "Questions about a post",
+      "body": "For labels shown on a social post or changes to a copy already published, contact the platform where you posted it."
+    }
+  ]
+}

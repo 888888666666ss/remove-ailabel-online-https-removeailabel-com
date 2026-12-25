@@ -1,0 +1,82 @@
+{
+  "title": "remove-ailabel.online | Free GPS Remover for Photos",
+  "description": "Looking for remove-ailabel.online? Remove GPS from a JPEG for free and see what stayed in the downloadable copy.",
+  "h1": "Remove GPS Location from a Photo",
+  "heroText": "Looking for remove-ailabel.online? The tool is free and needs no sign-in. Your browser processes the photo on your device without uploading it. Read the [privacy policy](/privacy/) to see what the site counts.",
+  "ctas": [
+    {
+      "label": "Remove photo GPS",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "supported-files",
+      "title": "Which files work",
+      "body": "Start with one JPEG photo. The tool checks what's inside the file, so renaming a PNG or HEIC with a .jpg extension won't make it readable here.",
+      "items": [
+        {
+          "title": "Pick the copy you plan to share",
+          "body": "A photo exported by an app may carry different EXIF data, the details stored alongside the image, than the version saved by your camera."
+        },
+        {
+          "title": "Read the first result",
+          "body": "The first check tells you whether it found GPS metadata in the original photo. If nothing was detected, the tool can return an unchanged copy instead of reporting a removal."
+        }
+      ]
+    },
+    {
+      "id": "verification",
+      "title": "Check what stayed",
+      "body": "The tool removes supported GPS fields without recompressing the picture or changing your original. Coordinates are stored separately from many [other photo details](https://exiftool.org/TagNames/EXIF.html), so removing them doesn't require stripping every camera setting.",
+      "steps": [
+        {
+          "title": "Compare the two reads",
+          "body": "The tool reads the exact copy it prepares for download. Look for removed entries and for retained values such as the camera model, photo orientation, capture time or exposure, when present and verified."
+        },
+        {
+          "title": "Interpret unchecked entries",
+          "body": "An unchecked entry does not tell you whether its value stayed the same. For example, don't assume an unchecked camera setting is intact just because the picture looks unchanged. See [how the tool works](/about/)."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Look beyond GPS",
+      "body": "The [EXIF GPS directory](https://exiftool.org/TagNames/GPS.html) can hold latitude, longitude and altitude. Removing supported entries from that directory can't tell you whether someone could still work out where the photo was taken.",
+      "items": [
+        {
+          "title": "Other file details",
+          "body": "Location data can also sit in XMP metadata, a separate set of file details. If a structure can't be safely edited, the tool won't offer a copy described as cleaned."
+        },
+        {
+          "title": "Clues in the picture",
+          "body": "Check for street signs, house numbers and recognizable landmarks before posting. If you've already shared the original elsewhere, that copy and any location you added to the post are unaffected."
+        },
+        {
+          "title": "Labels on a post",
+          "body": "Social platforms apply their own labels. This tool doesn't change them."
+        }
+      ]
+    },
+    {
+      "id": "return-to-tool",
+      "title": "Check your photo",
+      "body": "Start with the photo you want to send."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Remove Ailabel Online",
+        "url": "https://site.example/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "isAccessibleForFree": true
+      }
+    ]
+  }
+}

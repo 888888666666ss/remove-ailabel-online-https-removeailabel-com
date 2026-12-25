@@ -1,0 +1,612 @@
+{
+  "title": "Remove GPS Location from a Photo",
+  "description": "Remove GPS from a JPEG on your device, then check what changed and what stayed in the downloaded photo.",
+  "brandName": "Remove Ailabel Online",
+  "domain": "remove-ailabel-online-https-removeailabel-com.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "remove-ailabel.online | Free GPS Remover for Photos",
+      "description": "Looking for remove-ailabel.online? Remove GPS from a JPEG for free and see what stayed in the downloadable copy.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Remove Photo GPS",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "4d67cc7a6cba2b9518fb363dbab29b4e64fc794e64885232c649465a612d93ac",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:e0cc308ccdb75633fda93c6ae51fd5d0570b0ae952efc454d7146bf9535ccda5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | Remove Ailabel Online",
+      "description": "See what happens to your photo and what the site counts when you use the tool.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "077f67fef8a18f21f0513855a20e98c6c038c6e367e67839a23394f648e8114e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:391d7275b5aad7ee3f44e397051ee52e3dd6be3b914d77ca70c955f10992de4a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About This Tool | Remove Ailabel Online",
+      "description": "Find out what the photo location tool checks and who operates it.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About This Tool",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d22dd9482732445696a48311b236305ab692902a32e4ce34b54b6fe1ffe5bacd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:2c3bfa07f841f6aa74057c92df37d2f2f9bd193b6012a6638da25b20da9e13d3",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact | Remove Ailabel Online",
+      "description": "Send the site owner a question about a photo check or a privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact | Remove Ailabel Online",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1f2f8d980cc75700941aa8c0b29f0d39859c0b22faff4560bfd91fbca694d45b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:86b83dd3b65d830899f5c6ecc899244115fb50d6340d268ff907ffdd76c3ed8f",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | Remove Ailabel Online",
+      "description": "Read the terms for using the photo location tool and relying on its results.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use | Remove Ailabel Online",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1000e7c61c1e3d76c41b6e069db315319e72a4b9c3506eb2649a3e2538142171",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2f57f5c4ca1dc59da55313810e7466e4dc1714efb44fa192d8bb0f97d83aa412",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Notice | Remove Ailabel Online",
+      "description": "See the site's cookie policy and how to clear cookies through your browser.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Notice | Remove Ailabel Online",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d458624b539be35e73038385340043297da24d973200aeae2cd2f1e9e12c49bf",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8ea4de10aed719f33ac431d2fed00d232305eb5afa1f6fab97125e2e57c6900d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-24"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Remove Photo GPS",
+      "href": "/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#ffda46",
+    "surface": "#ffffff",
+    "text": "#103932",
+    "accent": "#103932",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "iconLanguage": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "responsive",
+    "motionMotifs": [],
+    "typeScale": 1.28,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#ffda46",
+      "surface": "#ffffff",
+      "text": "#103932",
+      "accent": "#103932",
+      "secondary": "#fff3bd",
+      "gradient": {
+        "angle": 195,
+        "from": "#e2c744",
+        "to": "#b7aa40"
+      },
+      "font": "'Public Sans', sans-serif",
+      "headingFont": "'Asap Condensed', sans-serif"
+    },
+    "variantDefaults": {
+      "tool": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Check what stayed",
+      "lede": "The tool reads the exact copy it prepares for download."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "断针缺口横贯已移除的定位行",
+          "capability": "gps-copy"
+        },
+        {
+          "type": "prose",
+          "source": "supported-files"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "steps",
+              "source": "verification"
+            },
+            {
+              "type": "media",
+              "source": "verification"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "limits"
+        },
+        {
+          "type": "actions",
+          "source": "return-to-tool"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "method"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "站内消息表单"
+          },
+          {
+            "type": "prose",
+            "source": "photo-results"
+          },
+          {
+            "type": "prose",
+            "source": "privacy-requests"
+          },
+          {
+            "type": "prose",
+            "source": "platform-questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "photo-files"
+          },
+          {
+            "type": "prose",
+            "source": "site-counts"
+          },
+          {
+            "type": "prose",
+            "source": "rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "permitted-use"
+          },
+          {
+            "type": "prose",
+            "source": "results-and-liability"
+          },
+          {
+            "type": "prose",
+            "source": "non-affiliation"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "cookie-categories"
+          },
+          {
+            "type": "prose",
+            "source": "clear-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "断针缺口横贯已移除的定位行",
+            "capability": "gps-copy"
+          },
+          {
+            "type": "prose",
+            "source": "supported-files"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "steps",
+                "source": "verification"
+              },
+              {
+                "type": "media",
+                "source": "verification"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "actions",
+            "source": "return-to-tool"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "gps-copy",
+      "title": "Remove Photo GPS",
+      "jtbd": "Inspect one local JPEG for EXIF GPS, remove supported GPS fields without re-encoding, and re-read the downloadable copy to report removed, retained, and unchecked metadata.",
+      "inputs": [
+        {
+          "id": "photo",
+          "kind": "file",
+          "label": "Choose one JPEG photo",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "12 MP phone JPEG with EXIF GPS, 3–6 MB"
+          }
+        }
+      ],
+      "output": {
+        "label": "Checked copy",
+        "description": "Inspect automatically, then Remove photo GPS. Re-read photo-cleaned.jpg before download; show Original and Copy, EXIF GPS removed or not detected, retained values including Orientation, unchecked fiel"
+      },
+      "acceptance": [
+        {
+          "id": "latitude",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Removed"
+            },
+            {
+              "kind": "contains",
+              "value": "Orientation"
+            },
+            {
+              "kind": "contains",
+              "value": "Retained"
+            },
+            {
+              "kind": "contains",
+              "value": "Unchecked"
+            }
+          ],
+          "files": {
+            "photo": {
+              "name": "north.jpg",
+              "mimeType": "image/jpeg",
+              "base64": "/9j/4QBkRXhpZgAASUkqAAgAAAACABIBAwABAAAABgAAACWIBAABAAAAJgAAAAAAAAACAAEAAgACAAAATgAAAAIABQADAAAARAAAAAAAAAAtAAAAAQAAAAIAAAABAAAAAwAAAAEAAAD/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkKDA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD/2wBDAQMDAwQDBAgEBAgQCwkLEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD/wAARCAAQABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAn/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AJVAA//Z"
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Bundled exifr and local byte checks only. No file or metadata leaves the browser."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Inspect one local JPEG for EXIF GPS, remove supported GPS fields without re-encoding, and re-read the downloadable copy to report removed, retained, and unchecked metadata."
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "ef8de568da75977dd6358174c125ffe6c188e20300ca302c2ccb15bcee967396",
+  "assetPlan": [],
+  "recipeCss": ":root{--background:#ffda46;--text:#103932;--accent:#103932;--on-accent:#ffffff;--surface:#ffffff;--surface-alt:#fff3bd;--line:#42665b;--radius:18px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.6}h1,h2,h3{font-family:'Asap Condensed',sans-serif;font-weight:700;letter-spacing:-.025em}.ss-tool{background:white;border-radius:var(--radius)}.ss-drop{border:2px dashed var(--line);border-radius:10px}.ss-drop:hover,.ss-drop.drag-over{background:var(--surface-alt);border-color:var(--accent);border-style:solid}.ss-primary{background:var(--accent);color:white;border-radius:10px;transition:background-color 140ms,transform 140ms}.ss-primary:hover{background:#062620}.ss-primary:active{background:#021713;transform:translateY(2px)}button:disabled,[aria-disabled=true]{background:#718780;color:white}:focus-visible{outline:3px solid #14584c;outline-offset:4px}a{color:inherit;text-underline-offset:.2em}a:hover{text-decoration-thickness:3px}[data-change=removed]{background:var(--background);font-weight:700}[data-tool-output]{font-variant-numeric:tabular-nums;overflow-wrap:anywhere;animation:readback 160ms ease-out}@keyframes readback{from{opacity:0;transform:translateY(5px)}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "gps-copy"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Asap+Condensed:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Photo tool",
+      "links": [
+        {
+          "label": "Remove Photo GPS",
+          "href": "/"
+        },
+        {
+          "label": "About This Tool",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Notice",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Remove Ailabel Online is an independent site run by its owner."
+}

@@ -1,0 +1,34 @@
+{
+  "title": "About This Tool | Remove Ailabel Online",
+  "description": "Find out what the photo location tool checks and who operates it.",
+  "h1": "About This Tool",
+  "heroText": "Remove Ailabel Online is for people who want to share a photo without sharing where their camera says it was taken.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How verification works",
+      "body": "The [photo location tool](/) reads EXIF GPS in one JPEG in your browser. It checks the copy prepared for download against the original and lists removals, verified retained details and unchecked fields."
+    },
+    {
+      "id": "scope",
+      "title": "What stays outside scope",
+      "body": "The tool doesn't retouch the picture or rewrite camera details. Signatures that record a photo's origin aren't a cleanup target."
+    },
+    {
+      "id": "operator",
+      "title": "Who runs it",
+      "body": "Remove Ailabel Online is an independent site run by its owner. For questions, use the [contact form](/contact/); for information about site counts, read the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "About This Tool",
+    "author": {
+      "@type": "Organization",
+      "name": "Remove Ailabel Online"
+    },
+    "url": "https://site.example/about/"
+  }
+}
