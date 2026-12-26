@@ -75,14 +75,14 @@
     {
       "path": "/about/",
       "contentKey": "about",
-      "title": "About This Tool | Remove Ailabel Online",
-      "description": "Find out what the photo location tool checks and who operates it.",
-      "index": false,
+      "title": "About remove-ailabel.online | Photo GPS Checks",
+      "description": "See how to read a JPEG GPS removal report, which camera details were verified and what visible landmarks can still reveal.",
+      "index": true,
       "canonical": "/about/",
       "navLabel": "About This Tool",
       "role": "about",
       "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
+      "indexPolicy": "index",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/about/",
@@ -98,7 +98,7 @@
       ],
       "copyContractRef": "copy:2c3bfa07f841f6aa74057c92df37d2f2f9bd193b6012a6638da25b20da9e13d3",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/contact/",
@@ -607,5 +607,8 @@
       ]
     }
   ],
-  "footerNote": "Remove Ailabel Online is an independent site run by its owner."
+  "footerNote": "Remove Ailabel Online is an independent site run by its owner.",
+  "analyticsTags": {
+    "ga4": "G-93CC8ETPXT"
+  }
 }

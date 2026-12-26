@@ -1,6 +1,6 @@
 {
-  "title": "About This Tool | Remove Ailabel Online",
-  "description": "Find out what the photo location tool checks and who operates it.",
+  "title": "About remove-ailabel.online | Photo GPS Checks",
+  "description": "See how to read a JPEG GPS removal report, which camera details were verified and what visible landmarks can still reveal.",
   "h1": "About This Tool",
   "heroText": "Remove Ailabel Online is for people who want to share a photo without sharing where their camera says it was taken.",
   "ctas": [],
@@ -8,12 +8,17 @@
     {
       "id": "method",
       "title": "How verification works",
-      "body": "The [photo location tool](/) reads EXIF GPS in one JPEG in your browser. It checks the copy prepared for download against the original and lists removals, verified retained details and unchecked fields."
+      "body": "The [homepage photo GPS tool](/) reads EXIF GPS in one JPEG in your browser. It checks the copy prepared for download against the original and lists removals, verified retained details and unchecked fields."
+    },
+    {
+      "id": "example",
+      "title": "Example: a photo at a train station",
+      "body": "Suppose the report shows “Removed” for GPS and “Retained” for a Pixel 8 camera model. The copy no longer has the original EXIF coordinates. The tool verified that both files list Pixel 8. If capture time is missing from the report, treat it as unchecked: the photo may still contain the time."
     },
     {
       "id": "scope",
       "title": "What stays outside scope",
-      "body": "The tool doesn't retouch the picture or rewrite camera details. Signatures that record a photo's origin aren't a cleanup target."
+      "body": "The tool doesn't retouch the picture or rewrite camera details. Signatures that record a photo's origin aren't a cleanup target. Visible landmarks such as the station clock tower or a platform sign can still identify the location. Check the image before sharing."
     },
     {
       "id": "operator",
@@ -29,6 +34,8 @@
       "@type": "Organization",
       "name": "Remove Ailabel Online"
     },
-    "url": "https://site.example/about/"
-  }
+    "url": "https://site.example/about/",
+    "dateModified": "2026-12-26"
+  },
+  "lastModified": "2026-12-26"
 }
