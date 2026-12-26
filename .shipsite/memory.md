@@ -14,7 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-26 · The JPEG demo uses an Unsplash lake photograph with illustrative GPS tags, not the cabin’s actual coordinates. — why: https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1050&q=80 matches the local image (under 1 channel level average difference); license https://unsplash.com/license. (from run_8823dc06-8a7)
 
 ## Open issues
 _(none yet)_
