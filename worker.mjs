@@ -224,7 +224,7 @@ async function api(request,env,url) {
     }else{
       const {name,props} = body;
       if(typeof name!=='string'|| !/^[a-z_]{2,48}$/.test(name)||['purchase','checkout_started','first_paid_use'].includes(name)) return reply(400);
-      const tags = Object.fromEntries(Object.entries(props??{}).filter(([k,v])=>/^(site_version_id|retry|probe|tool|capability|operation|error|reason|where|moment|offer|variant|experiment|plan|product|device|source|referrer_host|duration_ms|step|funnel|action|kind|code|result|value)$/.test(k) && ['string','boolean','number'].includes(typeof v) && String(v).length<=160));
+      const tags = Object.fromEntries(Object.entries(props??{}).filter(([k,v])=>/^(site_version_id|entrance|retry|probe|tool|capability|operation|error|reason|where|moment|offer|variant|experiment|plan|product|device|source|referrer_host|duration_ms|step|funnel|action|kind|code|result|value)$/.test(k) && ['string','boolean','number'].includes(typeof v) && String(v).length<=160));
       await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,path,JSON.stringify(tags),now,'').run();
     }
   } catch {return reply(503)}
