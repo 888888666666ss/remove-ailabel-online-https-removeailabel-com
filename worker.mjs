@@ -196,13 +196,48 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import {handleShipsiteAuth} from './lib/shipsite-auth.mjs';
+import {handleShipsiteRelay} from './lib/shipsite-relay.mjs';
+
+async function api(request,env,url) {
+  const auth = await handleShipsiteAuth(request,env);
+  if(auth) return auth;
+  const relay = await handleShipsiteRelay(request,env);
+  if(relay) return relay;
+  const reply = status => Response.json({ok:status===200},{status,headers:{'Cache-Control':'no-store'}});
+  const contact = url.pathname === '/api/_site/contact';
+  if (!contact && url.pathname !== '/api/_site/events') return reply(404);
+  if (request.method !== 'POST') return reply(405);
+  const origin = request.headers.get('Origin');
+  if (origin && origin !== url.origin) return reply(403);
+  if (Number(request.headers.get('content-length'))>32768) return reply(413);
+  const body = await request.json().catch(()=>null);
+  if (!body || typeof body !== 'object' || JSON.stringify(body).length>16000) return reply(400);
+  const path = typeof body.path==='string' && /^\/[a-z0-9/-]{0,120}$/i.test(body.path) ? body.path : contact?'/contact/':'/';
+  const now = new Date().toISOString(), id = crypto.randomUUID();
+  try {
+    if(contact){
+      const email=typeof body.email==='string'?body.email.trim():'';
+      const message=typeof body.message==='string'?body.message.trim():'';
+      if(!message || message.length>5000 || email.length>254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return reply(400);
+      await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,path,payload,created_at) VALUES (?,?,?,?)').bind(id,path,JSON.stringify({email,message}),now).run();
+    }else{
+      const {name,props} = body;
+      if(typeof name!=='string'|| !/^[a-z_]{2,48}$/.test(name)||['purchase','checkout_started','first_paid_use'].includes(name)) return reply(400);
+      const tags = Object.fromEntries(Object.entries(props??{}).filter(([k,v])=>/^(site_version_id|retry|probe|tool|capability|operation|error|reason|where|moment|offer|variant|experiment|plan|product|device|source|referrer_host|duration_ms|step|funnel|action|kind|code|result|value)$/.test(k) && ['string','boolean','number'].includes(typeof v) && String(v).length<=160));
+      await env.DB.prepare('INSERT INTO shipsite_events (id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind(id,name,path,JSON.stringify(tags),now,'').run();
+    }
+  } catch {return reply(503)}
+  return reply(200);
+}
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    const url = new URL(request.url);
+    const response = url.pathname.startsWith('/api/') ? await api(request,env,url) : await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
@@ -215,6 +250,7 @@ export default {
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+    if(preview) headers.set('X-Robots-Tag','noindex, nofollow');
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");

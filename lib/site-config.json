@@ -130,11 +130,11 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Terms of Use | Remove Ailabel Online",
+      "title": "Terms of Service | Remove Ailabel Online",
       "description": "Read the terms for using the photo location tool and relying on its results.",
       "index": false,
       "canonical": "/terms/",
-      "navLabel": "Terms of Use | Remove Ailabel Online",
+      "navLabel": "Terms of Service | Remove Ailabel Online",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -157,11 +157,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Cookie Notice | Remove Ailabel Online",
+      "title": "Cookie Policy | Remove Ailabel Online",
       "description": "See the site's cookie policy and how to clear cookies through your browser.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "Cookie Notice | Remove Ailabel Online",
+      "navLabel": "Cookie Policy | Remove Ailabel Online",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -598,11 +598,11 @@
           "href": "/privacy/"
         },
         {
-          "label": "Terms of Use",
+          "label": "Terms of Service",
           "href": "/terms/"
         },
         {
-          "label": "Cookie Notice",
+          "label": "Cookie Policy",
           "href": "/cookies/"
         }
       ]

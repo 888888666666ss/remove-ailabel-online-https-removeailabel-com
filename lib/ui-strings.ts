@@ -92,3 +92,4 @@ export function formatNumber(value: number, language: string, options?: Intl.Num
 export function formatPrice(amount: number, currency: string, language: string): string {
   return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
 }
+export const contactWords={email:'Reply email',message:'Message',submit:'Send message',sending:'Sending…',done:'Your message was saved for the site owner.',failed:'Your message was not saved. Check your connection and try again.',hint:'Leave out photos and coordinates.',tool:'Remove GPS from a photo'};
