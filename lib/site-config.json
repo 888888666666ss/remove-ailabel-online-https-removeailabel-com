@@ -608,6 +608,7 @@
     }
   ],
   "footerNote": "Remove Ailabel Online is an independent site run by its owner.",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-93CC8ETPXT"
   },
