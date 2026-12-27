@@ -61,3 +61,11 @@ main p{@apply max-w-lg;text-wrap:pretty}
 .message :focus-visible{outline:3px solid #103932;outline-offset:3px}
 .message :disabled{opacity:.65}
 .message p:empty{margin:0}
+
+.policy-copy > .ss-container {
+  @apply w-full max-w-lg flex flex-col;
+  justify-self: center;
+}
+
+.reference-table :is(tbody,tr,th,td) { @apply max-md:block; }
+.reference-table th { @apply md:w-1/3 max-md:border-0 max-md:pb-0; }
