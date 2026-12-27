@@ -17,9 +17,11 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  "choose": "Choose one JPEG photo",
-  "drop": "or drop it here",
-  "run": "Remove photo GPS",
+  "source": "Source",
+  "faq": "Photo GPS questions",
+  "choose": "Choose JPEG",
+  "drop": "or drop one photo here",
+  "run": "Remove EXIF GPS",
   "check": "Check unchanged copy",
   "gps": "EXIF GPS",
   "found": "Found",
@@ -35,8 +37,8 @@ const primary = {
   "again": "Choose another photo",
   "read": "Reading original",
   "work": "Checking the copy",
-  "done": "GPS removed from the copy",
-  "save": "Download photo-cleaned.jpg",
+  "done": "GPS removed",
+  "save": "Download JPEG",
   "remove": "Removed",
   "original": "Original",
   "copy": "Copy",
