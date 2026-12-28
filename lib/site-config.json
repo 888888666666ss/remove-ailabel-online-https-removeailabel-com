@@ -6,424 +6,242 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Free Photo GPS Remover | Remove Ailabel Online",
-    "description": "Remove EXIF GPS from one JPEG for free in your browser, then check what changed in the copy you can download.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "GPS Remover",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "42c26090ddac059166f3c030e01df9a073e7157be4b5b65828af6e296cbc370d",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:064be4af7df895a346e5108c4c962be6549fdee1e65d1c1ed2495d6622037063",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About Remove Ailabel Online",
-    "description": "Learn how Remove Ailabel Online checks photo location data and what the tool leaves to you.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b2da82c9accde2d99e8b1650524b5550ed06caa3d49965e45c7ac8681e9811fd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:48f4ddb9addf90eee98846b0e948b7502512e1a03c5a274aebefac1a73c8fa9a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy | Remove Ailabel Online",
-    "description": "See how your browser handles photos and how to ask about personal data.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "efb3e6cc811bc816d83af129a116c7c94a6a41d4c5698c10b5b027cd4128c022",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:05b065a490f1d5e813124f7b283ca568a9d794f862c14a07c47e8167b6a06515",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Remove Ailabel Online",
-    "description": "Use the contact form to report a photo result or ask about your data.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "c7ad41ac17a931e0684574d71918a72feb2c8d398a93b747d38c121df9a17bfb",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:c12a0154e1e62a683c4526e325a727f288c89a78e4b8ade41d7ec5a950a3f65e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use | Remove Ailabel Online",
-    "description": "Read the terms for using the photo location tool.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "578bd9c0ae243ef4129ee56f29495d9c0a214377c424b5a29642eede476b4f75",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:435d0ec10d775365c9a3ecf5ddecf12ff2c50dd7e6ee7ca1bb99f9f89ac6bfbb",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy | Remove Ailabel Online",
-    "description": "Read which cookies the site uses and how to clear them.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b560bbd52a3e0a33b7a0f0ffb4104d7d029286b72a12e1db03de410881b9b98f",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3e801e6cc2240197cba6db955d7f3b93ce20f198a04bf3ed7c8e9ab29141881a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Free Photo GPS Remover | Remove Ailabel Online",
+      "description": "Remove EXIF GPS from one JPEG for free in your browser, then check what changed in the copy you can download.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "GPS Remover",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "42c26090ddac059166f3c030e01df9a073e7157be4b5b65828af6e296cbc370d",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:064be4af7df895a346e5108c4c962be6549fdee1e65d1c1ed2495d6622037063",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About Remove Ailabel Online",
+      "description": "Learn how Remove Ailabel Online checks photo location data and what the tool leaves to you.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b2da82c9accde2d99e8b1650524b5550ed06caa3d49965e45c7ac8681e9811fd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:48f4ddb9addf90eee98846b0e948b7502512e1a03c5a274aebefac1a73c8fa9a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | Remove Ailabel Online",
+      "description": "See how your browser handles photos and how to ask about personal data.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "efb3e6cc811bc816d83af129a116c7c94a6a41d4c5698c10b5b027cd4128c022",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:05b065a490f1d5e813124f7b283ca568a9d794f862c14a07c47e8167b6a06515",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Remove Ailabel Online",
+      "description": "Use the contact form to report a photo result or ask about your data.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c7ad41ac17a931e0684574d71918a72feb2c8d398a93b747d38c121df9a17bfb",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:c12a0154e1e62a683c4526e325a727f288c89a78e4b8ade41d7ec5a950a3f65e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | Remove Ailabel Online",
+      "description": "Read the terms for using the photo location tool.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "578bd9c0ae243ef4129ee56f29495d9c0a214377c424b5a29642eede476b4f75",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:435d0ec10d775365c9a3ecf5ddecf12ff2c50dd7e6ee7ca1bb99f9f89ac6bfbb",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy | Remove Ailabel Online",
+      "description": "Read which cookies the site uses and how to clear them.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b560bbd52a3e0a33b7a0f0ffb4104d7d029286b72a12e1db03de410881b9b98f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3e801e6cc2240197cba6db955d7f3b93ce20f198a04bf3ed7c8e9ab29141881a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    }
+  ],
   "nav": [
-  {
-    "label": "GPS Remover",
-    "href": "/"
-  }
-],
+    {
+      "label": "GPS Remover",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#81e0eb",
-  "surface": "#ffffff",
-  "text": "#082d38",
-  "accent": "#ae104a",
-  "font": "Public Sans, sans-serif"
-},
-  "visual": {
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "responsive",
-  "motionMotifs": [],
-  "typeScale": 1.25,
-  "headingWeight": 800,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#81e0eb",
     "surface": "#ffffff",
     "text": "#082d38",
     "accent": "#ae104a",
-    "secondary": "#326372",
-    "gradient": {
-      "angle": 195,
-      "from": "#86c7d8",
-      "to": "#8fa2bb"
+    "font": "Public Sans, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "responsive",
+    "motionMotifs": [],
+    "typeScale": 1.25,
+    "headingWeight": 800,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#81e0eb",
+      "surface": "#ffffff",
+      "text": "#082d38",
+      "accent": "#ae104a",
+      "secondary": "#326372",
+      "gradient": {
+        "angle": 195,
+        "from": "#86c7d8",
+        "to": "#8fa2bb"
+      },
+      "font": "Public Sans, sans-serif",
+      "headingFont": "Urbanist, sans-serif"
     },
-    "font": "Public Sans, sans-serif",
-    "headingFont": "Urbanist, sans-serif"
-  },
-  "variantDefaults": {},
-  "aestheticDirection": "glacier photo proof",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1,
-      "section": 1
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Read the Copy Report",
-    "lede": "The report comes from a fresh read of the downloadable copy."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "hero"
-      },
-      {
-        "type": "tool",
-        "variant": "Pin point detaches on verified removal",
-        "capability": "gps"
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "prose",
-            "source": "report"
-          },
-          {
-            "type": "prose",
-            "source": "saved-copy"
-          },
-          {
-            "type": "prose",
-            "source": "scope"
-          }
-        ]
-      },
-      {
-        "type": "faq"
-      },
-      {
-        "type": "actions",
-        "source": "closing"
-      },
-      {
-        "type": "footer"
+    "variantDefaults": {},
+    "aestheticDirection": "glacier photo proof",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "method"
-        },
-        {
-          "type": "media",
-          "source": "method"
-        },
-        {
-          "type": "prose",
-          "source": "scope"
-        },
-        {
-          "type": "prose",
-          "source": "owner"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Read the Copy Report",
+      "lede": "The report comes from a fresh read of the downloadable copy."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "actions",
-          "variant": "Working contact form"
-        },
-        {
-          "type": "prose",
-          "source": "results"
-        },
-        {
-          "type": "prose",
-          "source": "privacy"
-        },
-        {
-          "type": "prose",
-          "source": "other-services"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "files"
-        },
-        {
-          "type": "prose",
-          "source": "messages"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "use"
-        },
-        {
-          "type": "prose",
-          "source": "results"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "use"
-        },
-        {
-          "type": "prose",
-          "source": "clear"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -467,116 +285,315 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "method"
+          },
+          {
+            "type": "media",
+            "source": "method"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "owner"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "Working contact form"
+          },
+          {
+            "type": "prose",
+            "source": "results"
+          },
+          {
+            "type": "prose",
+            "source": "privacy"
+          },
+          {
+            "type": "prose",
+            "source": "other-services"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "files"
+          },
+          {
+            "type": "prose",
+            "source": "messages"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "results"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "clear"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "Pin point detaches on verified removal",
+            "capability": "gps"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "report"
+              },
+              {
+                "type": "prose",
+                "source": "saved-copy"
+              },
+              {
+                "type": "prose",
+                "source": "scope"
+              }
+            ]
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "gps",
-    "title": "Remove GPS from a Photo",
-    "jtbd": "Inspect one local JPEG for EXIF GPS, remove supported GPS fields without re-encoding, and re-read the downloadable copy to report removed, retained, and unchecked metadata.",
-    "inputs": [
-      {
-        "id": "photo",
-        "kind": "file",
-        "label": "Choose JPEG",
-        "required": true,
-        "typical": {
-          "kind": "photo",
-          "profile": "12 MP JPEG with EXIF GPS, 3–6 MB"
-        }
-      }
-    ],
-    "output": {
-      "label": "Copy report",
-      "description": "Downloadable JPEG with reread GPS verdict and retained and unchecked fields"
-    },
-    "acceptance": [
-      {
-        "id": "latitude",
-        "given": {},
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "GPS removed"
-          },
-          {
-            "kind": "contains",
-            "value": "Retained"
-          },
-          {
-            "kind": "contains",
-            "value": "Unchecked"
-          }
-        ],
-        "files": {
-          "photo": {
-            "name": "latitude.jpg",
-            "mimeType": "image/jpeg",
-            "base64": "/9j/4QBYRXhpZgAASUkqAAgAAAABACWIBAABAAAAGgAAAAAAAAACAAEAAgACAAAATgAAAAIABQADAAAAOAAAAAAAAAAtAAAAAQAAAAoAAAABAAAAAQAAAAEAAAD/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkKDA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD/2wBDAQMDAwQDBAgEBAgQCwkLEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD/wAARCAAMABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAn/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AJVAA//Z"
+    {
+      "id": "gps",
+      "title": "Remove GPS from a Photo",
+      "jtbd": "Inspect one local JPEG for EXIF GPS, remove supported GPS fields without re-encoding, and re-read the downloadable copy to report removed, retained, and unchecked metadata.",
+      "inputs": [
+        {
+          "id": "photo",
+          "kind": "file",
+          "label": "Choose JPEG",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "12 MP JPEG with EXIF GPS, 3–6 MB"
           }
         }
-      }
+      ],
+      "output": {
+        "label": "Copy report",
+        "description": "Downloadable JPEG with reread GPS verdict and retained and unchecked fields"
+      },
+      "acceptance": [
+        {
+          "id": "latitude",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "GPS removed"
+            },
+            {
+              "kind": "contains",
+              "value": "Retained"
+            },
+            {
+              "kind": "contains",
+              "value": "Unchecked"
+            }
+          ],
+          "files": {
+            "photo": {
+              "name": "latitude.jpg",
+              "mimeType": "image/jpeg",
+              "base64": "/9j/4QBYRXhpZgAASUkqAAgAAAABACWIBAABAAAAGgAAAAAAAAACAAEAAgACAAAATgAAAAIABQADAAAAOAAAAAAAAAAtAAAAAQAAAAoAAAABAAAAAQAAAAEAAAD/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkKDA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD/2wBDAQMDAwQDBAgEBAgQCwkLEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD/wAARCAAMABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAn/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AJVAA//Z"
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Existing JPEG parser runs in this browser only."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Inspect one local JPEG for EXIF GPS, remove supported GPS fields without re-encoding, and re-read the downloadable copy to report removed, retained, and unchecked metadata."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Existing JPEG parser runs in this browser only."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Inspect one local JPEG for EXIF GPS, remove supported GPS fields without re-encoding, and re-read the downloadable copy to report removed, retained, and unchecked metadata."],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "8d1b6ea9e614f6b2e2e38b06c8f6d6372fbbef4fa375562a5d0dcc92c2f3f08f",
   "assetPlan": [],
   "recipeCss": ":root{--background:#81e0eb;--surface:#ffffff;--surface-alt:#e7fafc;--text:#082d38;--accent:#ae104a;--on-accent:#ffffff;--line:#326372;--radius:18px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif}h1,h2,h3{font-family:'Urbanist',sans-serif;letter-spacing:-.035em;font-weight:800}.ss-tool{background:white;border-radius:24px}.ss-drop{background:var(--surface-alt);border:2px dashed var(--line);border-radius:16px}.ss-drop:hover,.ss-drop.drag-over{background:#bdeff4;border-color:var(--accent)}.ss-primary{background:var(--accent);color:white;border-radius:12px}.ss-secondary,input,textarea,select{background:white;color:var(--text);border:2px solid var(--line);border-radius:12px}.ss-primary:hover{background:#870c39}.ss-primary:active{background:#62072a}.ss-secondary:hover,input:hover,textarea:hover,select:hover{border-color:var(--accent)}.ss-secondary:active{background:#ace4ea}:disabled,[aria-disabled=true]{background:#f4c4d6;color:#592039}:focus-visible{outline:3px solid #082d38;outline-offset:4px}a{color:inherit;text-decoration:underline}a:hover{color:#700728}[data-tool-output]{animation:read .18s ease-out}@keyframes read{from{opacity:0;transform:translateY(4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "gps"
+    "executableCapabilityIds": [
+      "gps"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Urbanist:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Urbanist:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Photo tool",
-    "links": [
-      {
-        "label": "GPS Remover",
-        "href": "/"
-      },
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
+    {
+      "title": "Photo tool",
+      "links": [
+        {
+          "label": "GPS Remover",
+          "href": "/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Remove Ailabel Online is independently operated.",
+  "analyticsTags": {
+    "ga4": "G-93CC8ETPXT"
   },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
-  "footerNote": "Remove Ailabel Online is independently operated."
+  "googleSiteVerification": "oclQgb6a5iV-5uYY46Ep7y8By23Ol-WCNb6o-cK9cPI"
 }
