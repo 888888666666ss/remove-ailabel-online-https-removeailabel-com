@@ -13,7 +13,7 @@ export function SiteHeader({config,route,currentPath}:Props){
  const activePath = currentPath ?? pathname ?? route?.path;
  const t=uiStringsFor(config.language);
  const links=[...config.nav,...(config.footerGroups??[]).flatMap(g=>g.links).filter(l=>['/about/','/contact/'].includes(l.href)&&!config.nav.some(n=>n.href===l.href))];
- return <><a href="#main" className="skip">{t.skip}</a><Header brand={<a href="/" className="ss-brand ss-cluster text-lead"><img width="36" height="36" src={config.brandLogo??undefined} alt=""/>{t.brand}</a>} links={links.map(l=><a key={l.href} href={l.href} aria-current={activePath && normalize(activePath)===normalize(l.href)?'page':undefined}>{l.label}</a>)}/></>
+ return <><a href="#main" className="skip">{t.skip}</a><Header brand={<a href="/" className="ss-brand ss-cluster text-lead"><img width="34" height="34" src={config.brandLogo??undefined} alt=""/><span>{t.brand}</span></a>} links={links.map(l=><a key={l.href} href={l.href} aria-current={activePath && normalize(activePath)===normalize(l.href)?'page':undefined}>{l.label}</a>)}/></>
 }
 export function SiteFooter({config}:Pick<Props,'config'>){
  return <Footer smallprint={<><p>{config.footerNote}</p><a href="https://shipsite.ai">{uiStringsFor(config.language).credit}</a></>}>{(config.footerGroups??[]).map(g=><div className="ss-stack" key={g.title}><strong>{g.title}</strong>{g.links.map(l=><a key={l.href} href={l.href}>{l.label}</a>)}</div>)}</Footer>

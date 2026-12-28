@@ -1,41 +1,42 @@
 {
-  "title": "About remove-ailabel.online | Photo GPS Checks",
-  "description": "See how to read a JPEG GPS removal report, which camera details were verified and what visible landmarks can still reveal.",
-  "h1": "About This Tool",
-  "heroText": "Remove Ailabel Online is for people who want to share a photo without sharing where their camera says it was taken.",
+  "title": "About Remove Ailabel Online",
+  "description": "Learn how Remove Ailabel Online checks photo location data and what the tool leaves to you.",
+  "h1": "About Remove Ailabel Online",
+  "heroText": "This site is for people who want to check a photo’s embedded location before sharing it.",
   "ctas": [],
   "sections": [
     {
       "id": "method",
-      "title": "How verification works",
-      "body": "The [homepage photo GPS tool](/) reads EXIF GPS in one JPEG in your browser. It checks the copy prepared for download against the original and lists removals, verified retained details and unchecked fields."
-    },
-    {
-      "id": "example",
-      "title": "Example: a photo at a train station",
-      "body": "Suppose the report shows “Removed” for GPS and “Retained” for a Pixel 8 camera model. The copy no longer has the original EXIF coordinates. The tool verified that both files list Pixel 8. If capture time is missing from the report, treat it as unchecked: the photo may still contain the time."
+      "title": "How It Works",
+      "body": "Your browser reads EXIF GPS in a local JPEG, removes supported GPS fields without re-encoding the photo, then reads the copy again to show what was removed, retained, or unchecked."
     },
     {
       "id": "scope",
-      "title": "What stays outside scope",
-      "body": "The tool doesn't retouch the picture or rewrite camera details. Signatures that record a photo's origin aren't a cleanup target. Visible landmarks such as the station clock tower or a platform sign can still identify the location. Check the image before sharing."
+      "title": "What It Leaves Out",
+      "body": "The site does not rename files for you, attach them to a message, or edit details visible in the photo."
     },
     {
-      "id": "operator",
-      "title": "Who runs it",
-      "body": "Remove Ailabel Online is an independent site run by its owner. For questions, use the [contact form](/contact/); for information about site counts, read the [privacy policy](/privacy/)."
+      "id": "owner",
+      "title": "Who Runs It",
+      "body": "Remove Ailabel Online is an independent site run by its owner and is not affiliated with other brands mentioned here. [Contact the owner](/contact/) or [open the photo tool](/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "About This Tool",
-    "author": {
-      "@type": "Organization",
-      "name": "Remove Ailabel Online"
-    },
-    "url": "https://site.example/about/",
-    "dateModified": "2026-12-26"
-  },
-  "lastModified": "2026-12-26"
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "About Remove Ailabel Online",
+        "url": "https://site.example/about/",
+        "author": {
+          "@type": "Organization",
+          "name": "Remove Ailabel Online"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Remove Ailabel Online"
+        }
+      }
+    ]
+  }
 }

@@ -5,7 +5,11 @@ import type {UiStrings} from '@/lib/ui-strings';
 import type {Report} from '@/lib/jpeg';
 type Source={file:File;bytes:Uint8Array;report:Report;preview:string;sample:boolean};
 type Copy={report:Report;url:string};
-function PinPhoto(){return <svg aria-hidden="true" width="112" height="84" viewBox="0 0 112 84"><rect x="9" y="9" width="89" height="63" rx="6" fill="#ffda46" transform="rotate(-9 54 41)"/><rect x="16" y="14" width="87" height="62" rx="5" fill="white" stroke="#103932" strokeWidth="4"/><path d="M23 68L47 37 68 58 79 45 96 68Z" fill="#103932"/><circle cx="33" cy="31" r="6" fill="#ffda46"/><g transform="translate(64 -2) scale(.78)"><circle cx="32" cy="25" r="25" fill="#ffda46"/><path fill="#103932" fillRule="evenodd" d="M13 34A21 21 0 1 1 51 34ZM24 25a8 8 0 1 0 16 0 8 8 0 1 0-16 0M16 41h32L32 57Z"/></g></svg>}
+function PinPhoto(){return <svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84">
+ <rect x="4" y="17" width="78" height="60" rx="8" fill="white" stroke="#082d38" strokeWidth="4"/>
+ <path fill="#326372" d="M12 68L32 36L51 58L60 48L74 68Z"/><circle cx="18" cy="30" r="5" fill="#81e0eb"/>
+ <path className="point" fill="#ae104a" d="M56 26L73 48L90 26Z"/><circle cx="73" cy="19" r="18" fill="#ae104a"/><circle cx="73" cy="19" r="7" fill="white"/>
+ </svg>}
 function Comparison({a,b,t}:{a:Report;b:Report;t:UiStrings}){
  const pairs=[[t.orient,a.orientation,b.orientation],[t.model,a.model,b.model],[t.date,a.date,b.date],[t.pixels,`${a.width} × ${a.height}`,`${b.width} × ${b.height}`]];
  return <div className="comparison ss-stack"><div className="ss-repel p-related" data-change={a.gps?'removed':'same'}><strong>{t.gps}</strong><span>{t.original}: {a.gps?t.found:t.missing}</span><b>{t.copy}: {a.gps?t.remove:t.missing}</b></div>{pairs.map(([name,x,y])=>x!=null&&typeof x!=='object'&&x===y?<div key={name} className="ss-repel"><strong>{name}</strong><span>{t.original}: {String(x)}</span><span>{t.same}: {String(y)}</span></div>:null)}<p>{t.untested}</p></div>
@@ -23,10 +27,10 @@ export function Gps({t}:{t:UiStrings}){
   const id=++job.current;setSample(example);setError('');setBusy(t.read);save(false);
   let problem=t.load;
   try{
-   const m=await import('@/lib/jpeg');problem=t.bad;
+   const m=await import('@/lib/jpeg');
    if(multiple){problem=t.single;throw Error()}
    const file=example?new File([await (await fetch('/lake.jpg')).blob()],'lake.jpg',{type:'image/jpeg'}):input!;
-   const bytes=new Uint8Array(await file.arrayBuffer());const report=await m.inspect(bytes);
+   problem=t.bad;const bytes=new Uint8Array(await file.arrayBuffer());const report=await m.inspect(bytes);
    if(id!==job.current)return;
    setSource({file,bytes,report,preview:URL.createObjectURL(file),sample:example});setCopy(undefined);
   }catch{if(id===job.current)setError(problem)}finally{if(id===job.current)setBusy('')}
@@ -42,13 +46,13 @@ export function Gps({t}:{t:UiStrings}){
  }
  function reset(){job.current++;setBusy('');setSource(undefined);setCopy(undefined);setError('');save(false);setSample(false)}
  const state=error?'error':busy===t.work?'working':copy?'success':source?'ready':'idle';
- return <><div data-shipsite-sample={sample?'':undefined} data-capability="gps-copy" data-operation="gps-copy" data-state={state} data-error={error?'jpeg':undefined}>
+ return <><div data-shipsite-sample={sample?'':undefined} data-capability="gps" data-operation="gps" data-state={state==='ready'?'idle':state} data-error={error?'jpeg':undefined}>
  <ToolFrame id="tool" label={t.run} state={state==='ready'?'idle':state} error={error?'jpeg':undefined} input={<>
  <input id="photo" type="file" name="photo" data-tool-input="photo" aria-label={t.choose} hidden ref={picker} accept="image/jpeg,.jpg,.jpeg" onChange={e=>{Object.assign(e.currentTarget,{shipsiteFileReady:select(e.target.files).then(paint)});e.target.value=''}}/>
- {busy?<div className="ss-stack workspace" data-view="working" role="status"><p>{source?.file.name}</p><h2>{busy}</h2><progress max={100} value={source?65:20} aria-label={busy}/><button className="quiet" onClick={()=>{job.current++;setBusy('')}}>{t.cancel}</button></div>:!source?<div onClick={e=>{if(!(e.target as Element).closest('button,label'))picker.current?.click()}} onDragOver={e=>{e.preventDefault();drag(true)}} onDragLeave={()=>drag(false)} onDrop={e=>{e.preventDefault();drag(false);void select(e.dataTransfer.files)}}><Dropzone over={over}><PinPhoto/><PrimaryAction aria-controls="photo" onClick={()=>picker.current?.click()}>{t.choose}</PrimaryAction><label htmlFor="photo">{t.drop}</label></Dropzone></div>:
+ {busy?<div className="ss-stack workspace" data-view="working" role="status"><p>{source?.file.name}</p><h2>{busy}</h2><progress max={100} value={busy===t.work?65:20} aria-label={busy}/><button className="quiet" onClick={()=>{job.current++;setBusy('')}}>{t.cancel}</button></div>:!source?<div onClick={e=>{if(!(e.target as Element).closest('button,label'))picker.current?.click()}} onDragOver={e=>{e.preventDefault();drag(true)}} onDragLeave={()=>drag(false)} onDrop={e=>{e.preventDefault();drag(false);void select(e.dataTransfer.files)}}><Dropzone over={over}><PinPhoto/><PrimaryAction aria-controls="photo" onClick={()=>picker.current?.click()}>{t.choose}</PrimaryAction><span>{t.drop}</span></Dropzone></div>:
  <div className="ss-stack workspace" data-view={copy?'result':'ready'}>
- {!copy?<><img className="preview" src={source.preview} alt=""/><h2>{source.report.gps?t.ready:t.none} {source.file.name}</h2><PrimaryAction data-jtbd-action="gps-copy" onClick={run}>{source.report.gps?t.run:t.check}</PrimaryAction></>:<div className="ss-stack workspace" data-tool-output="gps-copy" role="status"><h2>{source.report.gps?t.done:t.noChange}</h2><a className="ss-primary" download={t.file} href={copy.url} onClick={()=>save(true)}>{t.save}</a><Comparison a={source.report} b={copy.report} t={t}/></div>}
+ {!copy?<><img className="preview" src={source.preview} alt=""/><h2>{source.report.gps?t.ready:t.none} {source.file.name}</h2><PrimaryAction data-jtbd-action="gps" onClick={run}>{source.report.gps?t.run:t.check}</PrimaryAction></>:<div className="ss-stack workspace result" data-tool-output="gps" role="status"><h2>{source.report.gps?t.done:t.noChange}</h2><p>{t.source}: {source.file.name}</p><a className="ss-primary" data-tool-download="jpeg" download={t.file} href={copy.url} onClick={()=>save(true)}>{t.save}</a><Comparison a={source.report} b={copy.report} t={t}/></div>}
  <button className="quiet" onClick={reset}>{t.again}</button>{saved&&!source.sample?<a href="/contact/">{t.feedback}</a>:null}</div>}
- {error?<p className="problem" role="alert" data-tool-output="gps-copy">{error}</p>:null}</>}/></div>
+ {error?<p className="problem" role="alert" data-tool-output="gps">{error}</p>:null}</>}/></div>
  {demo&&!source&&!busy?<figure className="example" data-shipsite-sample=""><img src="/lake.jpg" alt={t.sampleAlt} width="1050" height="700"/><figcaption className="ss-stack"><h2>{t.sample}</h2><Comparison a={demo[0]} b={demo[1]} t={t}/><button className="quiet" onClick={()=>{document.getElementById('tool')?.scrollIntoView();void select(null,true)}}>{t.try}</button></figcaption></figure>:null}</>
 }

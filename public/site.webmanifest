@@ -1,11 +1,11 @@
 {
   "name": "Remove Ailabel Online",
   "short_name": "Remove Ailabel Online",
-  "description": "Remove GPS from a JPEG on your device, then check what changed and what stayed in the downloaded photo.",
+  "description": "Check and remove supported GPS information from one JPEG in your browser, then download and verify the copy before sharing.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#ffda46",
-  "theme_color": "#ffda46",
+  "background_color": "#81e0eb",
+  "theme_color": "#81e0eb",
   "icons": [
     {
       "src": "/favicon.svg",
