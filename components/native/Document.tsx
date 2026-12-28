@@ -19,6 +19,7 @@ export function Document({config,route,content,children,kind}:NativeRouteProps &
    <a href="/">{contactWords.tool}</a>
  </Section> : content.sections.map((s,i)=><Section key={s.id} title={s.title} id={s.id} className={reading} band={kind==='method'?i===0:kind==='privacy'?i%2===0:true}>
  <p><Rich text={s.body}/></p>
+ {kind === "method" && s.id === "method" ? <img src="/images/twins.png" width="900" height="288" alt="Matching landscapes with a pin only on the first"/> : null}
  {s.items?.map(item=><div key={item.title}><h3>{item.title}</h3><p><Rich text={item.body}/></p></div>)}
  {i===content.sections.length-1&&!content.sections.some(x=>x.body.includes('](/)'))?<a href="/">{contactWords.tool}</a>:null}
  </Section>)}
