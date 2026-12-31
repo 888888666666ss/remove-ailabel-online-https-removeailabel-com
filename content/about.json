@@ -1,6 +1,6 @@
 {
   "title": "About Remove Ailabel Online",
-  "description": "Learn how Remove Ailabel Online checks photo location data and what the tool leaves to you.",
+  "description": "Find out how the photo GPS tool works, what it leaves alone, and who runs it.",
   "h1": "About Remove Ailabel Online",
   "heroText": "This site is for people who want to check a photo’s embedded location before sharing it.",
   "ctas": [],
@@ -23,20 +23,8 @@
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        "headline": "About Remove Ailabel Online",
-        "url": "https://site.example/about/",
-        "author": {
-          "@type": "Organization",
-          "name": "Remove Ailabel Online"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Remove Ailabel Online"
-        }
-      }
-    ]
+    "@type": "Article",
+    "headline": "About Remove Ailabel Online",
+    "url": "https://remove-ailabel.online/about/"
   }
 }

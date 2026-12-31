@@ -1,24 +1,30 @@
 {
   "title": "Contact Remove Ailabel Online",
-  "description": "Use the contact form to report a photo result or ask about your data.",
+  "description": "Write to the site owner about a photo result or a privacy request.",
   "h1": "Contact Remove Ailabel Online",
   "heroText": "Use the form on this page to write to the site owner.",
   "ctas": [],
   "sections": [
     {
-      "id": "results",
+      "id": "result",
       "title": "Report a Photo Result",
       "body": "Tell us your browser and device, what you expected, and what the result showed. Leave out the photo, its coordinates, and any personal filenames."
     },
     {
-      "id": "privacy",
+      "id": "data",
       "title": "Ask About Your Data",
       "body": "For a privacy or deletion request, describe the information you want us to review without sending sensitive details."
     },
     {
-      "id": "other-services",
+      "id": "other",
       "title": "Other Services",
-      "body": "For a photo or attachment already shared through another service, contact that service for help with its copy."
+      "body": "For a photo or attachment already shared through another service, contact that service for help with its copy. [Remove GPS from a photo](/)."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Remove Ailabel Online",
+    "url": "https://remove-ailabel.online/contact/"
+  }
 }

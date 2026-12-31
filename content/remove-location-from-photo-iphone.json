@@ -1,0 +1,90 @@
+{
+  "title": "How to Remove Location from a Photo on iPhone",
+  "description": "Hide location for one iPhone photo share, or save and check a separate JPEG you can reuse without changing the original in Photos.",
+  "h1": "Remove Photo Location on iPhone",
+  "heroText": "For a one-time share, turn off Location in the Photos sharing options. If you plan to send the photo again later, save a separate copy and check that file before sending it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "one-share",
+      "title": "Hide Location When Sharing",
+      "body": "Use the share sheet rather than editing the location on the photo itself.",
+      "steps": [
+        {
+          "title": "Open sharing options",
+          "body": "Select the photo in Photos, tap Share, then tap Options near the top of the share sheet."
+        },
+        {
+          "title": "Send the photo",
+          "body": "Turn off Location, tap Done, then choose how to send the photo. If Location isn’t available, don’t assume the outgoing file omits it."
+        },
+        {
+          "title": "Compare the two records",
+          "body": "Open Info in Photos to see the original location, which this setting leaves in place. Inspect the attachment the recipient actually saved; their app may discard metadata on its own."
+        }
+      ]
+    },
+    {
+      "id": "reusable-copy",
+      "title": "Save a Reusable Copy",
+      "body": "Start with one JPEG saved on your device. A sharing link or a HEIC file won’t work here.",
+      "steps": [
+        {
+          "title": "Remove embedded GPS",
+          "body": "Use the [free photo GPS remover](/) to remove supported EXIF GPS fields without uploading or re-encoding the picture."
+        },
+        {
+          "title": "Find the download",
+          "body": "Save the resulting copy and note its filename in Files. Use the name shown after saving, especially if your browser adds a number."
+        },
+        {
+          "title": "Reopen the saved file",
+          "body": "Select the download by filename for a fresh check. Attach that file next time rather than picking the original from Photos."
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "Read the Check Results",
+      "body": "Not detected means no matching field was found in the area inspected. Unchecked means that area wasn’t verified.",
+      "items": [
+        {
+          "title": "Check independently",
+          "body": "See the [ExifTool documentation](https://exiftool.org/exiftool_pod.html). Run `exiftool -a -G1 -s -gps:all` with the source path and then with the download path to compare reported GPS tags."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does turning off Camera location fix older photos?",
+      "answer": "No. Changing the Camera’s location permission affects future captures, not location already stored with a photo."
+    },
+    {
+      "question": "Can someone still tell where I took the picture?",
+      "answer": "Yes. Street signs and landmarks are part of the image and stay visible after a metadata edit."
+    },
+    {
+      "question": "What happens to a photo I already sent?",
+      "answer": "Nothing changes in a delivered attachment. Send the checked copy as a new attachment if the recipient needs it instead."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Remove Photo Location on iPhone",
+        "url": "https://remove-ailabel.online/remove-location-from-photo-iphone/",
+        "author": {
+          "@type": "Organization",
+          "name": "Remove Ailabel Online"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Remove Ailabel Online"
+        }
+      }
+    ]
+  }
+}

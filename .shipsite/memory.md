@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-31 · 暂停并排除宝宝照片生成器选题，不制作或推广。仅在能可靠清理并复核生成标记后才考虑调整首页，定位另页。 — owner's words: "若能做成可靠工具，再将 AI 元数据清理作为主方向，GPS 保留为独立功能页。当前增长计划里出现的 ai baby photo generator 与本站任务不符，也应先停下核查。" (from dijiang:turn_6d22a32b30ec44efb65d)
 
 ## Never do
 _(none yet)_

@@ -1,11 +1,11 @@
 {
   "name": "Remove Ailabel Online",
   "short_name": "Remove Ailabel Online",
-  "description": "Check and remove supported GPS information from one JPEG in your browser, then download and verify the copy before sharing.",
+  "description": "Check one JPEG for EXIF GPS and remove supported location fields for free. Your browser does the work on your device without uploading the photo or asking you to sign in.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#81e0eb",
-  "theme_color": "#81e0eb",
+  "background_color": "#ffdb56",
+  "theme_color": "#ffdb56",
   "icons": [
     {
       "src": "/favicon.svg",
