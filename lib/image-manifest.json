@@ -1,1 +1,34 @@
-{}
+{
+  "/images/paired-cut.png": {
+    "width": 900,
+    "height": 300,
+    "variants": [
+      {
+        "src": "/images/derived/paired-cut.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/paired-cut.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/twins.png": {
+    "width": 900,
+    "height": 288,
+    "variants": [
+      {
+        "src": "/images/derived/twins.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/twins.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}

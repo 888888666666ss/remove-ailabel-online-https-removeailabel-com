@@ -16,5 +16,8 @@ export function SiteHeader({config,route,currentPath}:Props){
  return <><a href="#main" className="skip">{t.skip}</a><Header brand={<a href="/" className="ss-brand ss-cluster text-lead wordmark"><img width="36" height="36" src={config.brandLogo??undefined} alt=""/><span>{t.brand}</span></a>} links={links.map(l=><a key={l.href} href={l.href} aria-current={activePath && normalize(activePath)===normalize(l.href)?'page':undefined}>{l.label}</a>)}/></>
 }
 export function SiteFooter({config}:Pick<Props,'config'>){
- return <Footer smallprint={<><p>{config.footerNote}</p><a href="https://shipsite.ai">{uiStringsFor(config.language).credit}</a></>}>{(config.footerGroups??[]).map(g=><div className="ss-stack" key={g.title}><strong className="footer-heading">{g.title}</strong>{g.links.map(l=><a key={l.href} href={l.href}>{l.label}</a>)}</div>)}</Footer>
+ const path=usePathname();
+ const guide='/remove-location-from-photo-iphone/';
+ const listed=(href:string)=>href!==guide || normalize(path??'')===normalize(guide);
+ return <Footer smallprint={<><p>{config.footerNote}</p><a href="https://shipsite.ai">{uiStringsFor(config.language).credit}</a></>}>{(config.footerGroups??[]).map(g=><div className="ss-stack" key={g.title}><strong className="footer-heading">{g.title}</strong>{g.links.filter(l=>listed(l.href)).map(l=><a key={l.href} href={l.href}>{l.label}</a>)}</div>)}</Footer>
 }

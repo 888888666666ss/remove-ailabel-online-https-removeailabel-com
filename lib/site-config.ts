@@ -210,7 +210,20 @@ export type SiteConfig = {
   googleSiteVerification?: string | null;
 };
 
-export const siteConfig = rawSiteConfig as unknown as SiteConfig;
+const configured = rawSiteConfig as unknown as SiteConfig;
+// The iPhone comparison requires real device evidence before publication.
+// Allow editorial review by direct preview URL only until the route is released.
+const guidePath = '/remove-location-from-photo-iphone/';
+function reviewConfig(config: SiteConfig): SiteConfig {
+  if (!isPreviewDeployment() || config.routes.some(r => r.path === guidePath)) return config;
+  const {title, description, h1} = require('../content/remove-location-from-photo-iphone.json');
+  const guide: Route = {
+    path: guidePath, canonical: guidePath, contentKey: 'remove-location-from-photo-iphone',
+    title, description, navLabel: h1, index: false, publicExposure: false, routeArchetype: 'article_guide'
+  };
+  return {...config, routes: [...config.routes, guide]};
+}
+export const siteConfig = reviewConfig(configured);
 
 // Route paths are compared after normalization. The catch-all segment array
 // never carries a trailing slash, while route contracts frequently do
