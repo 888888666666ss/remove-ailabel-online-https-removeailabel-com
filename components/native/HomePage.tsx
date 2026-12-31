@@ -3,7 +3,7 @@ import {SiteHeader,SiteFooter} from '../site/SiteChrome';
 import {uiStringsFor} from '@/lib/ui-strings';
 import {Gps} from './Gps';
 import type {NativeRouteProps} from './registry';
-export function Rich({text}:{text:string}){return <>{text.split(/(\[[^\]]+\]\([^)]+\))/g).map((s,i)=>{const m=s.match(/^\[([^\]]+)\]\(([^)]+)\)$/);return m?<a key={i} href={m[2]}>{m[1]}</a>:s})}</>}
+export function Rich({text}:{text:string}){return <>{text.split(/(`[^`]+`|\[[^\]]+\]\([^)]+\))/g).map((s,i)=>{if(s.startsWith("`")) return <code key={i}>{s.slice(1,-1)}</code>;const m=s.match(/^\[([^\]]+)\]\(([^)]+)\)$/);return m?<a key={i} href={m[2]}>{m[1]}</a>:s})}</>}
 export default function HomePage({config,content,route}:NativeRouteProps){
  const t=uiStringsFor(config.language);
  return <><SiteHeader config={config} route={route}/><main id="main">
@@ -18,7 +18,7 @@ export default function HomePage({config,content,route}:NativeRouteProps){
     <p><Rich text={s.body}/></p>
     {s.steps ? <div className="ss-scroll"><table aria-label={s.title}><tbody>{s.steps.map(step => <tr key={step.title}>
       <th scope="row">{step.title}</th><td><Rich text={step.body}/></td>
-    </tr>)}</tbody></table></div> : (s.items||[]).map((p,j)=><div className="ss-stack" key={j}><h3>{p.title}</h3><p><Rich text={p.body}/></p></div>)}
+    </tr>)}</tbody></table></div> : <dl className="report-list">{s.items?.map(p=><div key={p.title}><dt>{p.title}</dt><dd><Rich text={p.body}/></dd></div>)}</dl>}
    </Section>;
   })}
  </main><SiteFooter config={config}/></>
