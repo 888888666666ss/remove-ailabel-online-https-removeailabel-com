@@ -19,6 +19,7 @@ export default function HomePage({config,content,route}:NativeRouteProps){
     {s.steps ? <div className="ss-scroll"><table aria-label={s.title}><tbody>{s.steps.map(step => <tr key={step.title}>
       <th scope="row">{step.title}</th><td><Rich text={step.body}/></td>
     </tr>)}</tbody></table></div> : <dl className="report-list">{s.items?.map(p=><div key={p.title}><dt>{p.title}</dt><dd><Rich text={p.body}/></dd></div>)}</dl>}
+    {s.id==='report' && <a href="/jpeg-exif-gps/">Compare a portrait JPEG’s orientation before and after GPS removal</a>}
    </Section>;
   })}
  </main><SiteFooter config={config}/></>

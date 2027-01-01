@@ -45,6 +45,18 @@
       "lastModified": "2026-12-27"
     },
     {
+      "path": "/jpeg-exif-gps/",
+      "contentKey": "jpeg-exif-gps",
+      "title": "Remove GPS From a JPEG and Check EXIF Orientation",
+      "description": "Try a portrait JPEG or choose your own. Remove supported EXIF GPS locally and compare orientation, stored dimensions and previews with your saved copy.",
+      "canonical": "/jpeg-exif-gps/",
+      "navLabel": "JPEG Orientation Check",
+      "routeArchetype": "article_guide",
+      "publicExposure": true,
+      "indexPolicy": "index",
+      "index": true
+    },
+    {
       "path": "/about/",
       "contentKey": "about",
       "title": "About Remove Ailabel Online",
@@ -604,6 +616,10 @@
         {
           "label": "Remove Photo GPS",
           "href": "/"
+        },
+        {
+          "label": "JPEG Orientation Check",
+          "href": "/jpeg-exif-gps/"
         },
         {
           "label": "iPhone Photo Location Guide",
